@@ -1,5 +1,42 @@
 가천대학교 2022 3-1 졸업작품 "Story-Pot" 조입니다
 
+# 개발 동기
+![image](https://user-images.githubusercontent.com/67195557/174062428-a5b03cb9-a7fc-4986-8c8e-9f821da46817.png)
+***
+최근 유튜브와 같은 플랫폼을 통해 많은 사람들이 자신만의 컨텐츠를 제작하여 게시를 하고 있습니다.
+이러한 컨텐츠를 제작할 때 스토리보드를 작성하게 됩니다. 스토리보드란 자신이 만들고자 하는 컨텐츠를 미리 그려봄으로써 촬영을 하거나 편집을 할 때 자신의 생각대로 결과물을 도출해 내기 위하여 작성을 합니다. 그러나 스토리보드 작성이 생각처럼 쉽지는 않습니다. 우선 자신의 생각을 그림으로 표현한다는 것이 생각보다 어려운 작업이며, 모든 컷을 혼자 만들 경우 시간이 오래 걸립니다. 이를 다른 전문 콘티 업체에 맡긴다 할 지라도 비용이 많이 든다는 문제점이 있습니다. 
+이에 저희는 생각을 입력하면 이를 그림으로 표현하여 자동으로 스토리보드를 작성하는 프로그램을 개발하려고 합니다.
+
+# 개발 방향
+![image](https://user-images.githubusercontent.com/67195557/174064071-e01749fb-82d8-4e97-9511-f381745e9d19.png)
+## Step1
+### Input document
+자신이 만들고자 하는 컨텐츠를 소설과 같은 형태의 text로 입력을 넣어줍니다.
+
+## Step2
+### Select Type
+![image](https://user-images.githubusercontent.com/67195557/174065866-888b4c4b-5bf9-4156-b7b7-cb3ac129207d.png)
+![image](https://user-images.githubusercontent.com/67195557/174066939-c6605f13-215e-44b9-9255-d3316707f5c5.png)
+
+
+이미지 출처:https://kr.freepik.com/free-vector/hand-drawn-design-people-avatars_7081810.htm#query=person&position=7&from_view=keyword,
+https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=rollee07&logNo=220742295389
+
+
+스토리보드를 작성할 때 일관성 있는 배경과 인물을 그리기 위해서 메인이 되는 배경의 시대, 장소 등을 선택하고 인물의 특징을 선택합니다.
+
+### Extract Summarize
+
+![image](https://user-images.githubusercontent.com/67195557/174067827-9d6953dc-545e-4a8f-beac-28a7461548f4.png)
+이미지 출처:https://openai.com/blog/summarizing-books/
+
+
+미사어구나 추상적인 단어가 너무 많이 들어갈 경우 모델이 명확한 그림을 그려내기가 어렵습니다. 이를 해결하기 위해 핵심 내용만을 간추리기 위하여 요약을 사용합니다. 
+
+또한 핵심 키워드를 사용하여 문장을 요약하기 위하여 추출 요약과 생성 요약중 추출 요약의 방식을 사용할 예정입니다.
+### Choose Style
+![image](https://user-images.githubusercontent.com/67195557/174069108-9da58097-1ca4-4421-914c-a1acd01f0807.png)
+그림을 그려주는 DALL-E모델의 경우 그림의 화풍을 지정해 줄 수 없습니다. 따라서 랜덤하게 그려지는 화풍을 GAN(Generative Adversarial Networks)을 사용하여 비슷한 화풍으로 통일을 시켜줍니다.
 
 
 > KoBART (NLP Summarize)
