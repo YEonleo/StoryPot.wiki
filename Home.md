@@ -110,7 +110,6 @@ Reference: https://github.com/jina-ai/dalle-flow
 # 참고문헌
 ![image](https://user-images.githubusercontent.com/105867034/174082432-44bd3de3-883e-4675-9361-f571cb20a651.png)
 
-[![presentation]](https://youtu.be/fbeWulQN9QM "presentation")
 
 
 
