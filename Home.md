@@ -98,6 +98,16 @@ Reference: https://github.com/jina-ai/dalle-flow
 # SWOT
 ## Strength / Weakness / Opportunities / Threats
 ![image](https://user-images.githubusercontent.com/105867034/174081665-c73f2306-8781-49c8-9467-fc1ac66228bd.png)
+[Strength] 
+우리가 학교에서 배운 내용을 바탕으로 도구들을 간단히 하여 사용할 수 있다.
+DALL-E의 기본적인 함수 및 기능을 적용할 수 있다.
+[Weakness]
+여러가지 종류의 도구 및 소스들을 통일성있게 연결하고 합병하는 과정이 필요하다.
+[Opportunity]
+사용자의 개인적인 설정에 따라 요약 방법의 기준을 변경할 수 있다. (문장 개수, 분위기 등)
+[Threat]
+몇몇 DALL-E의 도구들(또는 그외 기술들)을 사용할 수 없게 막아두거나 비용이 발생할 수 있다.
+아니면 우리의 지식과 실력으로 활용할 수 없는 기술일 가능성이 있다.
 
 # Plan
 ## From 3-1 to 4-1
