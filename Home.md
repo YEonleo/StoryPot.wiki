@@ -86,3 +86,32 @@ Reference: https://github.com/jina-ai/dalle-flow
 ## 고흐 스타일에 DALL-E에서 생성된 이미지를 넣은경우
 ![ripksq_b451a5e5720c10259f938813592123393c2c26ea](https://user-images.githubusercontent.com/90837906/174015831-4521aaf4-bdd0-484b-bc98-652a652b5015.png)
 
+-------------------------------------------------
+# 예상되는 결과
+## 1) 개발에 소요되는 시간 감소
+사람들이 손으로 해야 하는 작업을 자동으로 진행해 줌으로서 시간이 절약됩니다.
+## 2) 개발에 소요되는 비용 감소
+인건비를 줄여 개발에 드는 비용이 절약됩니다.
+## 3) 미래의 높은 활용가치
+광고, 웹툰, 일러스트 등 다양한 2차 창작물로의 활용이 가능합니다.
+
+# SWOT
+## Strength / Weakness / Opportunities / Threats
+![image](https://user-images.githubusercontent.com/105867034/174081665-c73f2306-8781-49c8-9467-fc1ac66228bd.png)
+
+# Plan
+## From 3-1 to 4-1
+![image](https://user-images.githubusercontent.com/105867034/174082022-7f78845b-d839-4cb9-9f99-21e73c932cab.png)
+
+# 역할분담
+## 김용겸, 류상연, 차원우, 이서빈
+![image](https://user-images.githubusercontent.com/105867034/174082265-49911966-ff4a-4788-9d4c-d318df305382.png)
+
+# 참고문헌
+![image](https://user-images.githubusercontent.com/105867034/174082432-44bd3de3-883e-4675-9361-f571cb20a651.png)
+
+
+
+
+
+
