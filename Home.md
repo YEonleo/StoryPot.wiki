@@ -40,6 +40,8 @@ DALL-E Flow를 이용하여 Colab을 돌렸을때 단계별로 추출되는 값�
 ![Unknown](https://user-images.githubusercontent.com/90837906/174012248-c0989093-7944-4822-a990-5fc377680546.png)
 
 이와같이 일련의 과정을 걸쳐 저희가 원하는 이미지값을 출력합니다.
+
+
 Reference: https://github.com/jina-ai/dalle-flow
 > GAN(Generative Adversarial Networks) Deep Dream
 저희가 위에서 생성되어진 이미지를 기반으로 동일한 화풍을 변경하기위해 GAN중 Deep Dream을 이용할 예정입니다.
