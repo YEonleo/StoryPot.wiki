@@ -113,23 +113,25 @@ DALL-E의 기본적인 함수 및 기능을 적용할 수 있다.
 ## From 3-1 to 4-1
 ![image](https://user-images.githubusercontent.com/105867034/174082022-7f78845b-d839-4cb9-9f99-21e73c932cab.png)
 ### 3-1
-아이디어 도출, 기본적인 설계단계
+- 아이디어 도출, 기본적인 설계단계
 ### 여름방학
 - 요구되는 기본적인 기술학습 (머신러닝 알고리즘, 파이토치 등)
 - 데이터셋 수집
 ### 3-2
-NLP 모델 개발 (추출요약, 우리만의 함수들), DALL-E 학습(트레이닝)
+- NLP 모델 개발 (추출요약, 우리만의 함수들), DALL-E 학습(트레이닝)
 ### 겨울방학
-디버깅, 함수 추가 및 수정
+- 디버깅, 함수 추가 및 수정
 ### 4-1
-마무리 과정, 자료정리, 프로젝트의 SWOT 정리
+- 마무리 과정, 자료정리, 프로젝트의 SWOT 정리
 
 # 역할분담
 ## 김용겸, 류상연, 차원우, 이서빈
 ![image](https://user-images.githubusercontent.com/105867034/174082265-49911966-ff4a-4788-9d4c-d318df305382.png)
 
 # 참고문헌
-![image](https://user-images.githubusercontent.com/105867034/174082432-44bd3de3-883e-4675-9361-f571cb20a651.png)
+![image](https://user-images.githubusercontent.com/105867034/174086429-1bb90565-d8c1-42fc-b865-f2c9efa34a86.png)
+
+
 
 
 
