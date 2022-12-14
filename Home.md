@@ -23,7 +23,7 @@
 ### Analogy style
 스토리보드를 작성할 때 일관성 있는 배경과 인물을 그리기 위해서 메인이 되는 배경의 시대, 장소 등을 선택하고 인물의 특징을 선택합니다.             
 화풍(Oriental, Oil painting, Black and white, Fantasy, Vivid, Sketch ... etc.)에 따라서 각각 다른 이미지 결과가 출력됩니다.                      
-![image](https://user-images.githubusercontent.com/105867034/207576077-767c70b2-5e19-4380-82a7-cd9a09455ea3.png)
+![image](https://user-images.githubusercontent.com/105867034/207576077-767c70b2-5e19-4380-82a7-cd9a09455ea3.png)                 
 Stable Diffusion을 사용해 출력한 결과입니다. 이 Diagram에서는 News -> Black and white / Fairy tale & Narration -> Oil painting 이 어울리는 것을 확인할 수 있습니다.
 
 ### Extract Summarize
