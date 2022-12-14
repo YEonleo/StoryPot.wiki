@@ -26,30 +26,30 @@
 ![image](https://user-images.githubusercontent.com/105867034/207576077-767c70b2-5e19-4380-82a7-cd9a09455ea3.png)                 
 Stable Diffusion을 사용해 출력한 결과입니다. 이 Diagram에서는 News -> Black and white / Fairy tale & Narration -> Oil painting 이 어울리는 것을 확인할 수 있습니다.
 
-### Extract Summarize
-
+### Extract Summarize            
 ![image](https://user-images.githubusercontent.com/67195557/174067827-9d6953dc-545e-4a8f-beac-28a7461548f4.png)
 이미지 출처:https://openai.com/blog/summarizing-books/
 
-
 미사어구나 추상적인 단어가 너무 많이 들어갈 경우 모델이 명확한 그림을 그려내기가 어렵습니다. 이를 해결하기 위해 핵심 내용만을 간추리기 위하여 요약을 사용합니다. 
 
-또한 핵심 키워드를 사용하여 문장을 요약하기 위하여 추출 요약과 생성 요약중 추출 요약의 방식을 사용할 예정입니다.
+또한 핵심 키워드를 사용하여 문장을 요약하기 위하여 추출 요약과 생성 요약중 추출 요약의 방식을 사용하였습니다.                
+![image](https://user-images.githubusercontent.com/105867034/207577924-207a539c-7e50-46b0-aa48-bcc7453c793e.png)
+
 ### Choose Style
 ![image](https://user-images.githubusercontent.com/67195557/174069108-9da58097-1ca4-4421-914c-a1acd01f0807.png)
 그림을 그려주는 DALL-E모델의 경우 그림의 화풍을 지정해 줄 수 없습니다. 따라서 랜덤하게 그려지는 화풍을 GAN(Generative Adversarial Networks)을 사용하여 비슷한 화풍으로 통일을 시켜줍니다.
 
 
-> KoBART (NLP Summarize)
+> KoBART (NLP Summarize) and T5 v1.1
 
 ***
 
 BART(Bidirectional and Auto-Regressive Transformers)는 입력 텍스트 일부에 노이즈를 추가하여 이를 다시 원문으로 복구하는 autoencoder의 형태로 학습이 됩니다. 한국어 BART(이하 KoBART) 는 논문에서 사용된 Text Infilling 노이즈 함수를 사용하여 40GB 이상의 한국어 텍스트에 대해서 학습한 한국어 encoder-decoder 언어 모델입니다
 
 저희는 이중 KoBART의 5개 기능중 Summarization 기능을 사용하여 저희의 입력받은 텍스트들을 요약할 예정입니다.
+이외에도 KoBart와 비슷하지만 더 좋은 정확도를 보이는 T5 v1.1 모델을 사용하여 추출 요약을 진행한 후 성능비교를 해보았습니다.
 
 ## KoBART Summarization에 임의의 뉴스를 요약한 예시
-
 
 <img width="792" alt="스크린샷 2022-06-16 15 43 22" src="https://user-images.githubusercontent.com/90837906/174008440-946c8ef1-555c-4e79-b58c-fdc7c53bb8ff.png">
 <img width="748" alt="스크린샷 2022-06-16 15 43 54" src="https://user-images.githubusercontent.com/90837906/174008459-c6547927-adf6-4de7-8b59-ac821d8d20c3.png">
