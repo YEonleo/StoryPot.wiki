@@ -8,11 +8,14 @@
 이에 저희는 생각을 입력하면 이를 그림으로 표현하여 자동으로 스토리보드를 작성하는 프로그램을 개발하려고 합니다.             
 이 프로그램을 개발함으로써 난독증이 있어서 글을 읽고 쓰는데 어려움을 겪는 환자에게 이미지로 이해를 도울 수 있고, 일반 대중들에게 전체적인 스토리 이해를 편하고 간결하게 할 수 있도록 돕기 위해 일러스트 예시를 보여줄 수 있습니다.
 
+
 # 개발 방향
 ![image](https://user-images.githubusercontent.com/105867034/207573590-3d2d9f81-613f-416b-9810-00822239747d.png)
+
 ## Step1
 ### Input document
 자신이 만들고자 하는 컨텐츠를 '소설, 신문, 드라마'와 같은 형태의 text로 입력을 넣어줍니다.
+
 
 ## Step2
 ### [Pre] Using survey result
@@ -20,11 +23,13 @@
 1) 각각의 카테고리에 어울리는 스타일(화풍)을 결정하고 평가한 뒤,             
 2) 선별된 이미지가 추출 요약한 내용을 잘 반영하는지 설문조사하는 과정입니다.
 
+
 ### Analogy style
 스토리보드를 작성할 때 일관성 있는 배경과 인물을 그리기 위해서 메인이 되는 배경의 시대, 장소 등을 선택하고 인물의 특징을 선택합니다.             
 화풍(Oriental, Oil painting, Black and white, Fantasy, Vivid, Sketch ... etc.)에 따라서 각각 다른 이미지 결과가 출력됩니다.                      
 ![image](https://user-images.githubusercontent.com/105867034/207576077-767c70b2-5e19-4380-82a7-cd9a09455ea3.png)                 
 Stable Diffusion을 사용해 출력한 결과입니다. 이 Diagram에서는 News -> Black and white / Fairy tale & Narration -> Oil painting 이 어울리는 것을 확인할 수 있습니다.
+
 
 ### Extract Summarize            
 ![image](https://user-images.githubusercontent.com/67195557/174067827-9d6953dc-545e-4a8f-beac-28a7461548f4.png)
@@ -35,11 +40,6 @@ Stable Diffusion을 사용해 출력한 결과입니다. 이 Diagram에서는 Ne
 또한 핵심 키워드를 사용하여 문장을 요약하기 위하여 추출 요약과 생성 요약중 추출 요약의 방식을 사용하였습니다.                
 ![image](https://user-images.githubusercontent.com/105867034/207577924-207a539c-7e50-46b0-aa48-bcc7453c793e.png)
 
-### Choose Style
-![image](https://user-images.githubusercontent.com/67195557/174069108-9da58097-1ca4-4421-914c-a1acd01f0807.png)
-그림을 그려주는 DALL-E모델의 경우 그림의 화풍을 지정해 줄 수 없습니다. 따라서 랜덤하게 그려지는 화풍을 GAN(Generative Adversarial Networks)을 사용하여 비슷한 화풍으로 통일을 시켜줍니다.
-
-
 > KoBART (NLP Summarize) and T5 v1.1
 
 ***
@@ -48,6 +48,7 @@ BART(Bidirectional and Auto-Regressive Transformers)는 입력 텍스트 일부�
 
 저희는 이중 KoBART의 5개 기능중 Summarization 기능을 사용하여 저희의 입력받은 텍스트들을 요약할 예정입니다.
 이외에도 KoBart와 비슷하지만 더 좋은 정확도를 보이는 T5 v1.1 모델을 사용하여 추출 요약을 진행한 후 성능비교를 해보았습니다.
+
 
 ## KoBART Summarization에 임의의 뉴스를 요약한 예시
 
@@ -60,7 +61,6 @@ Reference: https://github.com/SKT-AI/KoBART
 > DALL-E (Draw)
 
 ***
-
 
 DALL·E Flow는 Text Prompt 에서 고화질 이미지를 생성하기 위한 대화형 WorkFlow 입니다.
 저희는 DALL-E Flow를 이용하여 저희가 원하는 스토리보드의 컷씬을 생성해 낼것입니다.
@@ -103,7 +103,8 @@ Reference: https://github.com/jina-ai/dalle-flow
 - 우리가 학교에서 배운 내용을 바탕으로 도구들을 간단히 하여 사용할 수 있다.
 - DALL-E의 기본적인 함수 및 기능을 적용할 수 있다.
 ### [Weakness]
-- 여러가지 종류의 도구 및 소스들을 통일성있게 연결하고 합병하는 과정이 필요하다.
+- 여러가지 종류의 도구 및 소스들을 통일성있게 연결하고 합병하는 과정이 필요하다.                ㅏ
+- (Stable Diffusion의 한계) 대부분의 사람들은 출력된 이미지가 요약된 문장을 잘 나타낸다고 생각하지만, 그에 반대하는 사람들도 무시할 수 없을 만큼 많이 있다. 이는 AI 창작의 지속적인 논란 중 하나이다.           
 ### [Opportunity]
 - 사용자의 개인적인 설정에 따라 요약 방법의 기준을 변경할 수 있다. (문장 개수, 분위기 등)
 ### [Threat]
