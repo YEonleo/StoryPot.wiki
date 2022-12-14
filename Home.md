@@ -9,7 +9,7 @@
 이 프로그램을 개발함으로써 난독증이 있어서 글을 읽고 쓰는데 어려움을 겪는 환자에게 이미지로 이해를 도울 수 있고, 일반 대중들에게 전체적인 스토리 이해를 편하고 간결하게 할 수 있도록 돕기 위해 일러스트 예시를 보여줄 수 있습니다.
 
 # 개발 방향
-![image](https://user-images.githubusercontent.com/67195557/174064071-e01749fb-82d8-4e97-9511-f381745e9d19.png)
+![image](https://user-images.githubusercontent.com/105867034/207573590-3d2d9f81-613f-416b-9810-00822239747d.png)
 ## Step1
 ### Input document
 자신이 만들고자 하는 컨텐츠를 소설과 같은 형태의 text로 입력을 넣어줍니다.
