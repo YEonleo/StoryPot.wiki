@@ -12,7 +12,7 @@
 ![image](https://user-images.githubusercontent.com/105867034/207573590-3d2d9f81-613f-416b-9810-00822239747d.png)
 ## Step1
 ### Input document
-자신이 만들고자 하는 컨텐츠를 소설과 같은 형태의 text로 입력을 넣어줍니다.
+자신이 만들고자 하는 컨텐츠를 '소설, 신문, 드라마'와 같은 형태의 text로 입력을 넣어줍니다.
 
 ## Step2
 ### Select Type
