@@ -15,16 +15,16 @@
 자신이 만들고자 하는 컨텐츠를 '소설, 신문, 드라마'와 같은 형태의 text로 입력을 넣어줍니다.
 
 ## Step2
-### Select Type
-![image](https://user-images.githubusercontent.com/67195557/174065866-888b4c4b-5bf9-4156-b7b7-cb3ac129207d.png)
-![image](https://user-images.githubusercontent.com/67195557/174066939-c6605f13-215e-44b9-9255-d3316707f5c5.png)
+### [Pre] Using survey result
+![image](https://user-images.githubusercontent.com/105867034/207574736-e6c3349b-1178-430c-95a6-16f7858eaae9.png)
+1) 각각의 카테고리에 어울리는 스타일(화풍)을 결정하고 평가한 뒤,             
+2) 선별된 이미지가 추출 요약한 내용을 잘 반영하는지 설문조사하는 과정입니다.
 
-
-이미지 출처:https://kr.freepik.com/free-vector/hand-drawn-design-people-avatars_7081810.htm#query=person&position=7&from_view=keyword,
-https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=rollee07&logNo=220742295389
-
-
-스토리보드를 작성할 때 일관성 있는 배경과 인물을 그리기 위해서 메인이 되는 배경의 시대, 장소 등을 선택하고 인물의 특징을 선택합니다.
+### Analogy style
+스토리보드를 작성할 때 일관성 있는 배경과 인물을 그리기 위해서 메인이 되는 배경의 시대, 장소 등을 선택하고 인물의 특징을 선택합니다.             
+화풍(Oriental, Oil painting, Black and white, Fantasy, Vivid, Sketch ... etc.)에 따라서 각각 다른 이미지 결과가 출력됩니다.                      
+![image](https://user-images.githubusercontent.com/105867034/207576077-767c70b2-5e19-4380-82a7-cd9a09455ea3.png)
+Stable Diffusion을 사용해 출력한 결과입니다. 이 Diagram에서는 News -> Black and white / Fairy tale & Narration -> Oil painting 이 어울리는 것을 확인할 수 있습니다.
 
 ### Extract Summarize
 
